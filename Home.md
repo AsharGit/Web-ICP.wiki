@@ -11,6 +11,8 @@ For this ICP we were asked to work with WebStorm and GitHub to get familiar with
 ![Creating directories](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Local%20directories.png)
 ## Creation of index.html in WebStorm:
 ![Creating index](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Index%20code.png)
+## Web view of index.html:
+![Creating index](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Index%20output.png)
 ## Updated README:
 ![Updating readme](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Readme%20updated.png)
 ## Forking an existing repo:
