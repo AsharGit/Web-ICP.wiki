@@ -12,13 +12,13 @@ For this ICP we learned how to create a working application that can take an ord
 ### We have event listeners to execute when either of the buttons is clicked
 ### When the summary button is clicked we check to see what toppings have been chosen and create a text summary of the options
 ![Code](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-9/codeSummary.png)
-### 
+### Code to send email with summary of order
 ![Code](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-9/codeEmail.png)
-## 
+## The order page
 ![Output](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-9/order.png)
-## 
+## Summary of the order displayed in another view
 ![Output](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-9/summary.png)
-## 
+## An email created to send order summary
 ![Output](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-9/email.png)
 
 
