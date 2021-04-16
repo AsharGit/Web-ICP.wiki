@@ -11,13 +11,15 @@ Our objective for this ICP is to create an application that uses the built in se
 ### 
 ### Second part of the ICP involves taking a picture with the camera
 ![Code](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-11/codecamera.png)
-### 
+### Output
 ![App](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-11/camera.png)
 ### Third part of the ICP has us record and save a audio file
+### When I was testing the audio recording on the emulated android it did not work
+### Using it on a real phone however produced the desired audio output
 ![Code](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-11/coderecord.png)
 ### Final task of the ICP is to modify the code to append the inputted text and save it to the file
 ![Code](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-11/codesave.png)
-### 
+### Output
 ![App](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-11/textsave.png)
 
 
