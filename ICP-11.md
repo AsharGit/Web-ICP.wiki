@@ -8,7 +8,7 @@ Our objective for this ICP is to create an application that uses the built in se
 ### When "Locate me" button is clicked the GPS shows the location of the user
 ### We ask user for permission and then use the GPS to get longitude and latitude coordinates to set current location
 ![Code](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-11/codelocation.png)
-### The output shows the location of the user
+### The output shows the location of the user, however due to an unknown error I was unable to produce the output
 ![App](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-11/location.png)
 # Second part of the ICP involves taking a picture with the camera
 ### We add permission similar to previous task which allows us to use the camera functionality
