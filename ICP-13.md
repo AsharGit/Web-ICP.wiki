@@ -22,7 +22,7 @@ Our objective for this ICP is to use Speech to Text functionality in our android
 ### If the user mentions they are unwell, the application asks the user to describe their symptoms
 ![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-13/unwell.png)
 ### If the user thanks the medical buddy application, the application responds using the getName function
-![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-13/getName.png)
+![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-13/getname.png)
 ### This allows the function to retrieve the previously stored name and respond back using their name
 ![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-13/thanks.png)
 ### Finally, if the user mentions medicines, the application suggests medicines for a fever
