@@ -8,6 +8,10 @@ Our objective for this ICP is to use Speech to Text functionality in our android
 ![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-13/codegreet.png)
 ### We can modify the code to greet the user with a "Hello" when the application first starts
 ![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-13/greet.png)
+## We need to now set up a prompt to respond to the user's statements
+### We use if statements to set up speak responses when the application hears certain keywords
+### We also set up setText statements to show what is being said by Text to Speech
+![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-13/prompt.png)
 ### If the user responds with a "Hello" they are asked for their name and they can reply by introducing themselves
 ![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-13/name.png)
 ### The application is then able to use the setName function to record the user's name and store it for later use
