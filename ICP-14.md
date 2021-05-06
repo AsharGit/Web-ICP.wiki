@@ -8,6 +8,7 @@ Our objective for this ICP is to learn how to use the calendar, add events and c
 ### We begin by using the base design of notification app provided to us
 ### We can add a a couple of text views to display the dates
 ## The first task of our ICP is to add a calendar view to have a clickable calendar
+### We can add the calendar view in our design screen
 ![](https://github.com/AsharGit/Web-ICP-1/blob/main/Documentation/Mobile-ICP-14/design.png)
 ## The next task is to display the current date when the application runs
 ### We use Calendar to get the date and use SimpleDateFormat to format our current date
